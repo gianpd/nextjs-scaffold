@@ -1,0 +1,18 @@
+# Dependencies
+node_modules
+bun.lockb
+
+# Next
+.next
+out
+
+# Env
+.env
+.env.*.local
+
+# Misc
+.DS_Store
+*.log
+coverage
+
+
